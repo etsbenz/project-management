@@ -1,0 +1,335 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Global Helpers ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isOwnerUid(uid) {
+      return isVerified() && request.auth.uid == uid;
+    }
+
+    function isValidDateStr(d) {
+      return d is string && d.size() == 10 && d.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function isValidOptionalDateStr(d) {
+      return d is string && (d.size() == 0 || (d.size() == 10 && d.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')));
+    }
+
+    function isValidOptionalUrl(u) {
+      return u is string && u.size() <= 400 && (u.size() == 0 || u.matches('^https?://.*'));
+    }
+
+    // --- Validation Blueprints ---
+
+    function isValidCompanyProfile(data, userId) {
+      return data.keys().hasAll([
+        'ownerId', 'companyName', 'siret', 'tvaNumber', 'address',
+        'email', 'phone', 'invoicePrefix', 'defaultTvaRate',
+        'footerNotes', 'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId', 'companyName', 'siret', 'tvaNumber', 'address',
+        'email', 'phone', 'invoicePrefix', 'defaultTvaRate',
+        'footerNotes', 'createdAt', 'updatedAt'
+      ])
+      && data.ownerId is string && data.ownerId == userId && data.ownerId == request.auth.uid
+      && data.companyName is string && data.companyName.size() >= 1 && data.companyName.size() <= 120
+      && data.siret is string && data.siret.size() <= 32
+      && data.tvaNumber is string && data.tvaNumber.size() <= 32
+      && data.address is string && data.address.size() <= 300
+      && data.email is string && data.email.size() <= 120
+      && data.phone is string && data.phone.size() <= 40
+      && data.invoicePrefix is string && data.invoicePrefix.size() >= 1 && data.invoicePrefix.size() <= 12 && data.invoicePrefix.matches('^[A-Z0-9\\-]+$')
+      && data.defaultTvaRate is number && data.defaultTvaRate >= 0 && data.defaultTvaRate <= 100
+      && data.footerNotes is string && data.footerNotes.size() <= 500
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidInventoryItem(data) {
+      return data.keys().hasAll([
+        'ownerId', 'name', 'sku', 'category', 'quantity', 'minThreshold',
+        'unit', 'purchasePriceHt', 'salePriceHt', 'tvaRate', 'supplier',
+        'notes', 'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId', 'name', 'sku', 'category', 'quantity', 'minThreshold',
+        'unit', 'purchasePriceHt', 'salePriceHt', 'tvaRate', 'supplier',
+        'notes', 'createdAt', 'updatedAt'
+      ])
+      && data.ownerId is string && data.ownerId == request.auth.uid
+      && data.name is string && data.name.size() >= 1 && data.name.size() <= 120
+      && data.sku is string && data.sku.size() >= 1 && data.sku.size() <= 40
+      && data.category is string && data.category.size() >= 1 && data.category.size() <= 60
+      && data.quantity is number && data.quantity >= 0 && data.quantity <= 1000000
+      && data.minThreshold is number && data.minThreshold >= 0 && data.minThreshold <= 1000000
+      && data.unit is string && data.unit.size() >= 1 && data.unit.size() <= 24
+      && data.purchasePriceHt is number && data.purchasePriceHt >= 0 && data.purchasePriceHt <= 10000000
+      && data.salePriceHt is number && data.salePriceHt >= 0 && data.salePriceHt <= 10000000
+      && data.tvaRate is number && data.tvaRate >= 0 && data.tvaRate <= 100
+      && data.supplier is string && data.supplier.size() <= 120
+      && data.notes is string && data.notes.size() <= 500
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidInvoice(data) {
+      return data.keys().hasAll([
+        'ownerId', 'invoiceNumber', 'clientName', 'clientEmail', 'clientAddress',
+        'issueDate', 'dueDate', 'status', 'subtotalHt', 'tvaAmount',
+        'totalTtc', 'lineCount', 'notes', 'paidAt', 'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId', 'invoiceNumber', 'clientName', 'clientEmail', 'clientAddress',
+        'issueDate', 'dueDate', 'status', 'subtotalHt', 'tvaAmount',
+        'totalTtc', 'lineCount', 'notes', 'paidAt', 'createdAt', 'updatedAt'
+      ])
+      && data.ownerId is string && data.ownerId == request.auth.uid
+      && data.invoiceNumber is string && data.invoiceNumber.size() >= 1 && data.invoiceNumber.size() <= 40
+      && data.clientName is string && data.clientName.size() >= 1 && data.clientName.size() <= 120
+      && data.clientEmail is string && data.clientEmail.size() <= 120
+      && data.clientAddress is string && data.clientAddress.size() <= 300
+      && isValidDateStr(data.issueDate)
+      && isValidDateStr(data.dueDate)
+      && data.status in ['draft', 'sent', 'paid', 'overdue', 'cancelled']
+      && data.subtotalHt is number && data.subtotalHt >= 0 && data.subtotalHt <= 100000000
+      && data.tvaAmount is number && data.tvaAmount >= 0 && data.tvaAmount <= 100000000
+      && data.totalTtc is number && data.totalTtc >= 0 && data.totalTtc <= 100000000
+      && data.lineCount is int && data.lineCount >= 1 && data.lineCount <= 50
+      && data.notes is string && data.notes.size() <= 500
+      && data.paidAt is string && data.paidAt.size() <= 25
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidInvoiceTransition(fromStatus, toStatus) {
+      return (fromStatus == 'draft' && toStatus in ['draft', 'sent', 'paid', 'cancelled'])
+        || (fromStatus == 'sent' && toStatus in ['sent', 'paid', 'overdue', 'cancelled'])
+        || (fromStatus == 'overdue' && toStatus in ['overdue', 'paid', 'cancelled']);
+    }
+
+    function isValidInvoiceLine(data, invoiceId) {
+      return data.keys().hasAll([
+        'ownerId', 'invoiceId', 'inventoryItemId', 'description',
+        'quantity', 'unitPriceHt', 'tvaRate', 'lineTotalHt', 'sortOrder',
+        'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId', 'invoiceId', 'inventoryItemId', 'description',
+        'quantity', 'unitPriceHt', 'tvaRate', 'lineTotalHt', 'sortOrder',
+        'createdAt', 'updatedAt'
+      ])
+      && data.ownerId is string && data.ownerId == request.auth.uid
+      && data.invoiceId is string && data.invoiceId == invoiceId
+      && data.inventoryItemId is string && data.inventoryItemId.size() <= 128
+      && data.description is string && data.description.size() >= 1 && data.description.size() <= 200
+      && data.quantity is number && data.quantity > 0 && data.quantity <= 1000000
+      && data.unitPriceHt is number && data.unitPriceHt >= 0 && data.unitPriceHt <= 10000000
+      && data.tvaRate is number && data.tvaRate >= 0 && data.tvaRate <= 100
+      && data.lineTotalHt is number && data.lineTotalHt >= 0 && data.lineTotalHt <= 100000000
+      && data.sortOrder is int && data.sortOrder >= 0 && data.sortOrder <= 100
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidPaperworkDocument(data) {
+      return data.keys().hasAll([
+        'ownerId', 'title', 'category', 'reference', 'status',
+        'dueDate', 'documentUrl', 'notes', 'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId', 'title', 'category', 'reference', 'status',
+        'dueDate', 'documentUrl', 'notes', 'createdAt', 'updatedAt'
+      ])
+      && data.ownerId is string && data.ownerId == request.auth.uid
+      && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+      && data.category in ['fiscal', 'social', 'juridique', 'contrats', 'assurances', 'fournisseurs', 'autre']
+      && data.reference is string && data.reference.size() <= 80
+      && data.status in ['todo', 'in_progress', 'done', 'archived']
+      && isValidOptionalDateStr(data.dueDate)
+      && isValidOptionalUrl(data.documentUrl)
+      && data.notes is string && data.notes.size() <= 1000
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    // --- Collection Rules ---
+
+    // 1. Private Company Profile (PII Isolation)
+    match /users/{userId}/private/{docId} {
+      allow get: if isValidId(userId) && isValidId(docId) && docId == 'company' && isOwnerUid(userId);
+      allow list: if false;
+      allow create: if isValidId(userId) && isValidId(docId) && docId == 'company'
+        && isOwnerUid(userId)
+        && isValidCompanyProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) && isValidId(docId) && docId == 'company'
+        && isOwnerUid(userId)
+        && isValidCompanyProfile(incoming(), userId)
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'companyName', 'siret', 'tvaNumber', 'address', 'email', 'phone',
+          'invoicePrefix', 'defaultTvaRate', 'footerNotes', 'updatedAt'
+        ]);
+      allow delete: if false;
+    }
+
+    // 2. Inventory Items
+    match /inventory/{itemId} {
+      allow get: if isValidId(itemId) && isVerified() && existing().ownerId == request.auth.uid;
+      allow list: if isVerified() && existing().ownerId == request.auth.uid;
+      allow create: if isValidId(itemId) && isVerified()
+        && isValidInventoryItem(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(itemId) && isVerified()
+        && isValidInventoryItem(incoming())
+        && existing().ownerId == request.auth.uid
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          // Action: Quick Stock Adjustment
+          incoming().diff(existing()).affectedKeys().hasOnly(['quantity', 'updatedAt']) ||
+          // Action: Full Item Edit
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'name', 'sku', 'category', 'quantity', 'minThreshold', 'unit',
+            'purchasePriceHt', 'salePriceHt', 'tvaRate', 'supplier', 'notes', 'updatedAt'
+          ])
+        );
+      allow delete: if isValidId(itemId) && isVerified() && existing().ownerId == request.auth.uid;
+    }
+
+    // 3. Invoices
+    match /invoices/{invoiceId} {
+      allow get: if isValidId(invoiceId) && isVerified() && existing().ownerId == request.auth.uid;
+      allow list: if isVerified() && existing().ownerId == request.auth.uid;
+      allow create: if isValidId(invoiceId) && isVerified()
+        && isValidInvoice(incoming())
+        && incoming().status in ['draft', 'sent']
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(invoiceId) && isVerified()
+        && isValidInvoice(incoming())
+        && existing().ownerId == request.auth.uid
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && existing().status != 'paid'
+        && existing().status != 'cancelled'
+        && (
+          // Action: Edit Draft Invoice
+          (
+            existing().status == 'draft'
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'invoiceNumber', 'clientName', 'clientEmail', 'clientAddress',
+              'issueDate', 'dueDate', 'subtotalHt', 'tvaAmount', 'totalTtc',
+              'lineCount', 'notes', 'updatedAt'
+            ])
+          ) ||
+          // Action: Status Transition
+          (
+            isValidInvoiceTransition(existing().status, incoming().status)
+            && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'paidAt', 'updatedAt'])
+          )
+        );
+      allow delete: if isValidId(invoiceId) && isVerified()
+        && existing().ownerId == request.auth.uid
+        && existing().status == 'draft';
+
+      // 4. Invoice Line Items (Master Gate via parent Invoice)
+      match /lines/{lineId} {
+        allow get: if isValidId(invoiceId) && isValidId(lineId) && isVerified()
+          && existing().ownerId == request.auth.uid
+          && get(/databases/$(database)/documents/invoices/$(invoiceId)).data.ownerId == request.auth.uid;
+        allow list: if isValidId(invoiceId) && isVerified()
+          && existing().ownerId == request.auth.uid
+          && get(/databases/$(database)/documents/invoices/$(invoiceId)).data.ownerId == request.auth.uid;
+        allow create: if isValidId(invoiceId) && isValidId(lineId) && isVerified()
+          && isValidInvoiceLine(incoming(), invoiceId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && getAfter(/databases/$(database)/documents/invoices/$(invoiceId)).data.ownerId == request.auth.uid
+          && (
+            getAfter(/databases/$(database)/documents/invoices/$(invoiceId)).data.status == 'draft'
+            || (
+              !exists(/databases/$(database)/documents/invoices/$(invoiceId))
+              && getAfter(/databases/$(database)/documents/invoices/$(invoiceId)).data.status == 'sent'
+            )
+          );
+        allow update: if isValidId(invoiceId) && isValidId(lineId) && isVerified()
+          && isValidInvoiceLine(incoming(), invoiceId)
+          && existing().ownerId == request.auth.uid
+          && incoming().ownerId == existing().ownerId
+          && incoming().invoiceId == existing().invoiceId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && get(/databases/$(database)/documents/invoices/$(invoiceId)).data.ownerId == request.auth.uid
+          && get(/databases/$(database)/documents/invoices/$(invoiceId)).data.status == 'draft'
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'inventoryItemId', 'description', 'quantity', 'unitPriceHt',
+            'tvaRate', 'lineTotalHt', 'sortOrder', 'updatedAt'
+          ]);
+        allow delete: if isValidId(invoiceId) && isValidId(lineId) && isVerified()
+          && existing().ownerId == request.auth.uid
+          && get(/databases/$(database)/documents/invoices/$(invoiceId)).data.ownerId == request.auth.uid
+          && get(/databases/$(database)/documents/invoices/$(invoiceId)).data.status == 'draft';
+      }
+    }
+
+    // 5. Paperwork Documents
+    match /paperwork/{docId} {
+      allow get: if isValidId(docId) && isVerified() && existing().ownerId == request.auth.uid;
+      allow list: if isVerified() && existing().ownerId == request.auth.uid;
+      allow create: if isValidId(docId) && isVerified()
+        && isValidPaperworkDocument(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(docId) && isVerified()
+        && isValidPaperworkDocument(incoming())
+        && existing().ownerId == request.auth.uid
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && existing().status != 'archived'
+        && (
+          // Action: Update Status
+          incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']) ||
+          // Action: Edit Paperwork Document
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'title', 'category', 'reference', 'status',
+            'dueDate', 'documentUrl', 'notes', 'updatedAt'
+          ])
+        );
+      allow delete: if isValidId(docId) && isVerified() && existing().ownerId == request.auth.uid;
+    }
+  }
+}

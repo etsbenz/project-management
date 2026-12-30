@@ -1,0 +1,372 @@
+Code Article,Famille,Chapitre,Désignation,Unité,Prix Unitaire (DA),Est Pourcentage,Type Prestation
+101a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble 7 paires,ML,40.0,NON,Linéaire
+101b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble 7 paires,ML,24.0,NON,Linéaire
+102a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble 14 paires,ML,49.0,NON,Linéaire
+102b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble 14 paires,ML,29.0,NON,Linéaire
+103a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble 28 paires,ML,51.0,NON,Linéaire
+103b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble 28 paires,ML,31.0,NON,Linéaire
+104a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble 56 paires,ML,55.0,NON,Linéaire
+104b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble 56 paires,ML,33.0,NON,Linéaire
+105a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble 112 paires,ML,59.0,NON,Linéaire
+105b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble 112 paires,ML,35.0,NON,Linéaire
+106a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble 224 paires,ML,70.0,NON,Linéaire
+106b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble 224 paires,ML,42.0,NON,Linéaire
+107a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble 448 paires,ML,81.0,NON,Linéaire
+107b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose cable 448 paires,ML,48.0,NON,Linéaire
+108a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble 896 paires,ML,91.0,NON,Linéaire
+108b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose cable 896 paires,ML,55.0,NON,Linéaire
+109a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose cable 1792 paires,ML,158.0,NON,Linéaire
+109b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble 1792 paires,ML,95.0,NON,Linéaire
+111,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Plus-value pour pose de câble conducteur 8/10,%,1.0,OUI,Plus-Value (%)
+120a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose cable à 7 paires,ML,37.0,NON,Linéaire
+120b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble à 7 paires,ML,22.0,NON,Linéaire
+121a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble à 14 paires,ML,41.0,NON,Linéaire
+121b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble à 14 paires,ML,25.0,NON,Linéaire
+122a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble à 28 paires,ML,44.0,NON,Linéaire
+122b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble à 28 paires,ML,26.0,NON,Linéaire
+123a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble à 56 paires,ML,48.0,NON,Linéaire
+123b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble à 56 paires,ML,29.0,NON,Linéaire
+124a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble à 112 paires,ML,53.0,NON,Linéaire
+124b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble à 112 paires,ML,32.0,NON,Linéaire
+126,Travaux Câbles Cuivre,Pose et Dépose de Câbles,"Plus-value pour pose ou dépose de câble à conducteurs calibre 0,8",%,1.0,OUI,Plus-Value (%)
+127,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Plus-value pour pose de câbles 7 à 112² série 88 et 89 en aérien sur filin porteur en acier y compris mise en place,%,1.0,OUI,Plus-Value (%)
+130a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble à 7 paires,ML,121.0,NON,Linéaire
+130b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble à 7 paires,ML,73.0,NON,Linéaire
+131a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble de 14 à 28 paires,ML,146.0,NON,Linéaire
+131b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble de 14 à 28 paires,ML,87.0,NON,Linéaire
+132a,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Pose câble de 56 à 112 paires,ML,188.0,NON,Linéaire
+132b,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Dépose câble de 56 à 112 paires,ML,113.0,NON,Linéaire
+136,Travaux Câbles Cuivre,Pose et Dépose de Câbles,"Plus-value pour pose de câble à conducteurs de calibre 0,8",%,1.0,OUI,Plus-Value (%)
+140,Travaux Câbles Cuivre,Pose et Dépose de Câbles,Transport de matériels y compris manutention,Tonne/Km,81.0,NON,Pondéral/Distance
+202,Travaux Câbles Cuivre,Raccordement des Joints,Raccordement câble à 7 paires,U,1128.0,NON,Unitaire
+203,Travaux Câbles Cuivre,Raccordement des Joints,Raccordement câble à 14 paires,U,1498.0,NON,Unitaire
+204,Travaux Câbles Cuivre,Raccordement des Joints,Raccordement câble à 28 paires,U,2048.0,NON,Unitaire
+205,Travaux Câbles Cuivre,Raccordement des Joints,Raccordement cable à 56 paires,U,3685.0,NON,Unitaire
+206,Travaux Câbles Cuivre,Raccordement des Joints,Raccordement cable à112 paires,U,6549.0,NON,Unitaire
+207,Travaux Câbles Cuivre,Raccordement des Joints,Raccordement cable à 224 paires,U,8988.0,NON,Unitaire
+208,Travaux Câbles Cuivre,Raccordement des Joints,Raccordement câble à 448 paires,U,16744.0,NON,Unitaire
+209,Travaux Câbles Cuivre,Raccordement des Joints,Raccordement câble à 896 paires,U,32200.0,NON,Unitaire
+210,Travaux Câbles Cuivre,Raccordement des Joints,Raccordement cable à 1792 paires,U,61823.0,NON,Unitaire
+211,Travaux Câbles Cuivre,Raccordement des Joints,Plus-value pour raccordement en façade ou en aérien,%,0.2,OUI,Plus-Value (%)
+225,Travaux Câbles Cuivre,Raccordement Joints Divisés,Raccordement d'un cable à 14 paires,U,1632.0,NON,Unitaire
+226,Travaux Câbles Cuivre,Raccordement Joints Divisés,Raccordement d'un câble à 28 paires,U,2590.0,NON,Unitaire
+227,Travaux Câbles Cuivre,Raccordement Joints Divisés,Raccordement d'un câble à 56 paires,U,4589.0,NON,Unitaire
+228,Travaux Câbles Cuivre,Raccordement Joints Divisés,Raccordement d'un cable à112 paires,U,7862.0,NON,Unitaire
+229,Travaux Câbles Cuivre,Raccordement Joints Divisés,Raccordement durable à 224 paires,U,11453.0,NON,Unitaire
+230,Travaux Câbles Cuivre,Raccordement Joints Divisés,Raccordement d'un cable à 448 paires,U,21027.0,NON,Unitaire
+231,Travaux Câbles Cuivre,Raccordement Joints Divisés,Raccordement d'un cable à 896 paires,U,38416.0,NON,Unitaire
+232,Travaux Câbles Cuivre,Raccordement Joints Divisés,Baccordement d'un cable à 1792 paires,U,75168.0,NON,Unitaire
+233,Travaux Câbles Cuivre,Raccordement Joints Divisés,Plus-value pour raccordement en façade ou en aérien,%,0.2,OUI,Plus-Value (%)
+240,Travaux Câbles Cuivre,Raccordement Joints en Service Direct,Baccordement d'un cable à 7 paires,U,1862.0,NON,Unitaire
+241,Travaux Câbles Cuivre,Raccordement Joints en Service Direct,Raccordement d'un cable à 14 paires,U,2472.0,NON,Unitaire
+242,Travaux Câbles Cuivre,Raccordement Joints en Service Direct,Raccordement d'un câble à 28 paires,U,3379.0,NON,Unitaire
+243,Travaux Câbles Cuivre,Raccordement Joints en Service Direct,Raccordement d'un câble à 56 paires,U,6080.0,NON,Unitaire
+244,Travaux Câbles Cuivre,Raccordement Joints en Service Direct,Raccordement d'un câble à 112 paires,U,10807.0,NON,Unitaire
+245,Travaux Câbles Cuivre,Raccordement Joints en Service Direct,Raccordement d'un câble à 224 paires,U,14832.0,NON,Unitaire
+246,Travaux Câbles Cuivre,Raccordement Joints en Service Direct,Raccordement d'un câble à 448 paires,U,27627.0,NON,Unitaire
+247,Travaux Câbles Cuivre,Raccordement Joints en Service Direct,Raccordement d'un câble à 896 paires,U,53129.0,NON,Unitaire
+248,Travaux Câbles Cuivre,Raccordement Joints en Service Direct,Raccordement d'un câble à 1792 paires,U,102008.0,NON,Unitaire
+249,Travaux Câbles Cuivre,Raccordement Joints en Service Direct,Plus-value pour raccordement en façade ou en aérien,%,0.2,OUI,Plus-Value (%)
+250,Travaux Câbles Cuivre,Raccordement Joints en Service Divisé,Raccordement d'un cable a 14 paires,U,2842.0,NON,Unitaire
+251,Travaux Câbles Cuivre,Raccordement Joints en Service Divisé,Raccordement d'un cable a 28 paires,U,3886.0,NON,Unitaire
+252,Travaux Câbles Cuivre,Raccordement Joints en Service Divisé,Raccordement d'un câble a 56 paires,U,6992.0,NON,Unitaire
+253,Travaux Câbles Cuivre,Raccordement Joints en Service Divisé,Raccordement d'un cable a 112 paires,U,12428.0,NON,Unitaire
+254,Travaux Câbles Cuivre,Raccordement Joints en Service Divisé,Raccordement d'un cable a 224 paires,U,17056.0,NON,Unitaire
+255,Travaux Câbles Cuivre,Raccordement Joints en Service Divisé,Raccordement d'un cable a 448 paires,U,31771.0,NON,Unitaire
+256,Travaux Câbles Cuivre,Raccordement Joints en Service Divisé,Raccordement dunable a 896 paires,U,61099.0,NON,Unitaire
+257,Travaux Câbles Cuivre,Raccordement Joints en Service Divisé,Raccordement d'un cable a 1792 paires,U,117310.0,NON,Unitaire
+258,Travaux Câbles Cuivre,Raccordement Joints en Service Divisé,Plus-value pour raccordement en façade ou en aérien,%,0.2,OUI,Plus-Value (%)
+260,Travaux Câbles Cuivre,Raccordement en Y,Raccordement d'un câble à 7 paires,U,2141.0,NON,Unitaire
+261,Travaux Câbles Cuivre,Raccordement en Y,Raccordement d'un cable à 14 paires,U,2842.0,NON,Unitaire
+262,Travaux Câbles Cuivre,Raccordement en Y,Raccordement d'un câble à 28 paires,U,3886.0,NON,Unitaire
+263,Travaux Câbles Cuivre,Raccordement en Y,Raccordement d'un câble à 56 paires,U,6992.0,NON,Unitaire
+264,Travaux Câbles Cuivre,Raccordement en Y,Raccordement d'un câble à 112 paires,U,12428.0,NON,Unitaire
+265,Travaux Câbles Cuivre,Raccordement en Y,Raccordement d'un câble à 224 paires,U,17056.0,NON,Unitaire
+266,Travaux Câbles Cuivre,Raccordement en Y,Raccordement d'un câble à 448 paires,U,31771.0,NON,Unitaire
+267,Travaux Câbles Cuivre,Raccordement en Y,Raccordement d'un câble à 896 paires,U,61099.0,NON,Unitaire
+268,Travaux Câbles Cuivre,Raccordement en Y,Raccordement d'un câble à 1792 paires,U,117310.0,NON,Unitaire
+273,Travaux Câbles Cuivre,Raccordement en Y,Moins-value pour paires en attente,U,8.0,NON,Unitaire
+274,Travaux Câbles Cuivre,Raccordement en Y,Moins-value pour paires non en service dans le cas d'intervention sur épissure en service,U,3.0,NON,Unitaire
+310,Travaux Câbles Cuivre,Têtes de Câbles,Raccordement de tête de câbles à 7 paires,U,1265.0,NON,Unitaire
+311,Travaux Câbles Cuivre,Têtes de Câbles,Raccordement de tête de câbles à 14 paires,U,2138.0,NON,Unitaire
+312,Travaux Câbles Cuivre,Têtes de Câbles,Raccordement de têtes de câbles à 28 paires,U,3038.0,NON,Unitaire
+313,Travaux Câbles Cuivre,Têtes de Câbles,Raccordement de tête de câbles à 56 paires,U,4831.0,NON,Unitaire
+314,Travaux Câbles Cuivre,Têtes de Câbles,Raccordement de tête de câbles à 112 paires,U,6422.0,NON,Unitaire
+315,Travaux Câbles Cuivre,Têtes de Câbles,Raccordement de tête de câbles à 224 paires,U,10048.0,NON,Unitaire
+316,Travaux Câbles Cuivre,Têtes de Câbles,Raccordement de tête de câbles à 448 paires,U,14194.0,NON,Unitaire
+317,Travaux Câbles Cuivre,Têtes de Câbles,Raccordement de tête de câbles à 896 paires,U,20154.0,NON,Unitaire
+324,Travaux Câbles Cuivre,Têtes de Câbles,Raccordement de tête de câbles S/R 112 paires,U,7139.0,NON,Unitaire
+325,Travaux Câbles Cuivre,Têtes de Câbles,Raccordement de tête de câbles S/R 224 paires,U,11280.0,NON,Unitaire
+326,Travaux Câbles Cuivre,Dispositifs Raccordement Terminaux,Boite d'immeuble à 7 paires,U,1367.0,NON,Unitaire
+327,Travaux Câbles Cuivre,Dispositifs Raccordement Terminaux,Boite d'immeuble à 14 paires,U,1504.0,NON,Unitaire
+328,Travaux Câbles Cuivre,Dispositifs Raccordement Terminaux,PC sur poteau à 7 paires,U,2645.0,NON,Unitaire
+329,Travaux Câbles Cuivre,Dispositifs Raccordement Terminaux,PC sur poteau à 14 paires,U,2913.0,NON,Unitaire
+330,Travaux Câbles Cuivre,Dispositifs Raccordement Terminaux,PC sur façade à 7 paires,U,2725.0,NON,Unitaire
+331,Travaux Câbles Cuivre,Dispositifs Raccordement Terminaux,PC sur façade à 14 paires,U,3054.0,NON,Unitaire
+401,Travaux Câbles Cuivre,Dispositifs Raccordement Terminaux,Pose de jarretière quel que soit sa longueur,U,86.0,NON,Unitaire
+402,Travaux Câbles Cuivre,Dispositifs Raccordement Terminaux,Dépose de jarretière quel que soit sa longueur,U,86.0,NON,Unitaire
+04-AB,Travaux Câbles Cuivre,Mutation d'Abonnés,Mutation avec reprise de branchement existant,U,1000.0,NON,Unitaire
+05-AB,Travaux Câbles Cuivre,Mutation d'Abonnés,Mutation avec pose de nouveau câble y compris dépose,U,1500.0,NON,Unitaire
+06-AB,Travaux Câbles Cuivre,Mutation d'Abonnés,Réfection ligne de branchement,U,1300.0,NON,Unitaire
+07-AB,Travaux Câbles Cuivre,Mutation d'Abonnés,Réfection ou modification d'installation intérieure,U,350.0,NON,Unitaire
+RA501,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Soufflage câble FO y compris fixation au niveau des chambres,ML,80.0,NON,Linéaire
+RA502a,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Pose de câble FO en conduite y compris fixation,ML,100.0,NON,Linéaire
+RA502b,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Dépose de câble FO en conduite,ML,40.0,NON,Linéaire
+RA503a,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Pose de câble FO en aérien,ML,80.0,NON,Linéaire
+RA503b,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Dépose de cable FO en aérien,ML,40.0,NON,Linéaire
+RA504a,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Pose de câble FO en façade y compris toute fourniture,ML,200.0,NON,Linéaire
+RA504b,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Dépose de câble FO en façade,ML,40.0,NON,Linéaire
+RA602,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,"Etiquetage de tous types de câble au niveau des chambres de tirage, des épissures, tètes de câble et répartiteurs optiques y compris fourniture de médaillons",U,200.0,NON,Unitaire
+RA605,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Pose et installation pour tout type d'armoire passif (SRO),U,19950.0,NON,Unitaire
+RA800,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,"Mise en place des coupleurs optiques ""splitter"" (toute capacité confondue)",U,1000.0,NON,Unitaire
+RA801,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Installation des boitiers de raccordement des abonnés d'extérieures (en façade ou sur appui) toutes capacités confondues,U,1500.0,NON,Unitaire
+RA802,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Installation des boitiers de raccordement des abonnés en chambres toutes capacités confondues,U,1500.0,NON,Unitaire
+RA803,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Installation des boitiers de raccordement immeuble toutes capacités confondues,U,1500.0,NON,Unitaire
+RA804,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,"Raccordement, test et mesure d'un brin de câble FO au niveau des joints, des têtes de câble et des armoires optiques(SRO). y compris fixation des têtes de cable, mise en place de boitier de protection, test et mesure d'acceptation",U,1000.0,NON,Unitaire
+RA900,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Clôture barbelée,ML,300.0,NON,Linéaire
+RA901,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Clôture en grillage rigide,ML,4000.0,NON,Linéaire
+RA920,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Fourniture et pose d'un chemin de câble type cablofil 50*50mm,ML,1000.0,NON,Linéaire
+RA921,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Fourniture et pose d'un chemin de câble de 200mm de large,ML,900.0,NON,Linéaire
+RA922,Fibre Optique (FTTH / ODN),Pose de Câbles Fibre Optique,Fourniture et pose d'une dalle marine capotée de 40*70mm,ML,1200.0,NON,Linéaire
+8600,Normalisation & Réparation Chambres,Surélévation des Chambres (5 à 15 cm),"Chambre type A (A1, A2, A3, A4)",U,4000.0,NON,Unitaire
+8601,Normalisation & Réparation Chambres,Surélévation des Chambres (5 à 15 cm),Chambre type A2R,U,4800.0,NON,Unitaire
+8602,Normalisation & Réparation Chambres,Surélévation des Chambres (5 à 15 cm),Chambre type A3R,U,5000.0,NON,Unitaire
+8603,Normalisation & Réparation Chambres,Surélévation des Chambres (5 à 15 cm),"Chambres type B1, B2, B1R, B2R",U,9000.0,NON,Unitaire
+8604,Normalisation & Réparation Chambres,Surélévation des Chambres (5 à 15 cm),Chambre type B3,U,11000.0,NON,Unitaire
+8605,Normalisation & Réparation Chambres,Surélévation des Chambres (5 à 15 cm),"Chambres type D1, C1 (à 01 dalle)",U,13000.0,NON,Unitaire
+8606,Normalisation & Réparation Chambres,Surélévation des Chambres (5 à 15 cm),"Chambres de type C1 (à 03 dalles). C2, D2",U,20000.0,NON,Unitaire
+8607,Normalisation & Réparation Chambres,Surélévation des Chambres (5 à 15 cm),"Chambres de type D3, D4, E1, E2, E3",U,30000.0,NON,Unitaire
+8608,Normalisation & Réparation Chambres,Surélévation des Chambres (5 à 15 cm),Chambre type E4,U,35000.0,NON,Unitaire
+8613,Normalisation & Réparation Chambres,Surélévation des Chambres (15 à 30 cm),"Chambre type A (A1, A2, A3, A4)",U,6300.0,NON,Unitaire
+8614,Normalisation & Réparation Chambres,Surélévation des Chambres (15 à 30 cm),Chambre type A2R,U,8000.0,NON,Unitaire
+8615,Normalisation & Réparation Chambres,Surélévation des Chambres (15 à 30 cm),Chambre type A3R,U,9000.0,NON,Unitaire
+8616,Normalisation & Réparation Chambres,Surélévation des Chambres (15 à 30 cm),"Chambres type B1, B2, B1R, B2R",U,12000.0,NON,Unitaire
+8617,Normalisation & Réparation Chambres,Surélévation des Chambres (15 à 30 cm),Chambre type B3,U,13000.0,NON,Unitaire
+8618,Normalisation & Réparation Chambres,Surélévation des Chambres (15 à 30 cm),"Chambres type D1, C1 (à 01 dalle)",U,18000.0,NON,Unitaire
+8619,Normalisation & Réparation Chambres,Surélévation des Chambres (15 à 30 cm),"Chambres de type C1 (à 03 dalles). C2, D2",U,25000.0,NON,Unitaire
+8620,Normalisation & Réparation Chambres,Surélévation des Chambres (15 à 30 cm),"Chambres de type D3, D4, E1, E2, E3",U,38000.0,NON,Unitaire
+8621,Normalisation & Réparation Chambres,Surélévation des Chambres (15 à 30 cm),Chambre type E4,U,45000.0,NON,Unitaire
+8625,Normalisation & Réparation Chambres,Réfection des Assises et Encadrements,"Réfection de l'assise chambres type A (A1, A2, A3, A4)",U,1807.0,NON,Unitaire
+8626,Normalisation & Réparation Chambres,Réfection des Assises et Encadrements,Réfection de l'assise chambres type A2R,U,2500.0,NON,Unitaire
+8627,Normalisation & Réparation Chambres,Réfection des Assises et Encadrements,"Réfection de l'assise chambres type A3R, D1, D2",U,3129.0,NON,Unitaire
+8628,Normalisation & Réparation Chambres,Réfection des Assises et Encadrements,"Réfection de l'assise chambres type B1, B2, C1, C2",U,3879.0,NON,Unitaire
+8629,Normalisation & Réparation Chambres,Réfection des Assises et Encadrements,"Réfection de l'assise chambres type B3, C3, B1R, B2R, D3, D4, E1, E2, E3, E4",U,5234.0,NON,Unitaire
+8640,Normalisation & Réparation Chambres,Modification des Chambres,Démolition de béton pour transformation de chambres,M³,6226.0,NON,Surfacique/Volumique
+8700,Normalisation & Réparation Chambres,Nettoyage et Entretien des Chambres,Recherche et déterrement de chambre (aiguillage sondage et déterrement),U,4800.0,NON,Unitaire
+8800,Normalisation & Réparation Chambres,Nettoyage et Entretien des Chambres,Nettoyage des chambres,M³,3000.0,NON,Surfacique/Volumique
+8810,Normalisation & Réparation Chambres,Nettoyage et Entretien des Chambres,Utilisation du Motopompe,H,600.0,NON,Taux Horaire
+8820,Normalisation & Réparation Chambres,Nettoyage et Entretien des Chambres,Nettoyage de fourreaux y compris aiguillage et mandrinage,ML,541.0,NON,Linéaire
+8821,Normalisation & Réparation Chambres,Nettoyage et Entretien des Chambres,"Réparation des casses, y compris fourniture de tous matériels",ML,2000.0,NON,Linéaire
+8900,Normalisation & Réparation Chambres,Nettoyage et Entretien des Chambres,Percement pour scellement des corbeaux,U,337.0,NON,Unitaire
+8910,Normalisation & Réparation Chambres,Nettoyage et Entretien des Chambres,Scellement des corbeaux,U,226.0,NON,Unitaire
+8920,Normalisation & Réparation Chambres,Nettoyage et Entretien des Chambres,Fourniture et scellement des corbeaux PM,U,598.0,NON,Unitaire
+8930,Normalisation & Réparation Chambres,Nettoyage et Entretien des Chambres,Fourniture et scellement des corbeaux GM,U,627.0,NON,Unitaire
+505,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Poteau simple de 5,50 m",U,2679.0,NON,Unitaire
+506,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Poteau simple de 6,25 m",U,2885.0,NON,Unitaire
+507,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Poteau simple de 7,00 m",U,3375.0,NON,Unitaire
+508,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Poteau simple de 8,00 m",U,3915.0,NON,Unitaire
+515,Infrastructures Aériennes,Pose et Dépose de Poteaux,Plus-value pour moisage (art. 505 à 508),%,0.4,OUI,Plus-Value (%)
+516,Infrastructures Aériennes,Pose et Dépose de Poteaux,Plus-value pour couplage (art. 505 à 508),%,0.6,OUI,Plus-Value (%)
+517,Infrastructures Aériennes,Pose et Dépose de Poteaux,Plus-value pour haubanage (art. 505 à 508),%,0.2,OUI,Plus-Value (%)
+518,Infrastructures Aériennes,Pose et Dépose de Poteaux,Armement quel que soit le type sauf le coin piton du prix des articles (art. 505 à 508),%,0.2,OUI,Plus-Value (%)
+519,Infrastructures Aériennes,Pose et Dépose de Poteaux,Plus-value pour terrain dur nécessitant marteau piqueur (art. 505 à 508),%,0.2,OUI,Plus-Value (%)
+656,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Poteau simple de 5,50 m et 6,25m",U,2782.0,NON,Unitaire
+678,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Poteau simple de 7,00 m et 8,00m",U,3645.0,NON,Unitaire
+700,Infrastructures Aériennes,Pose et Dépose de Poteaux,Transport de poteaux y compris manutention,Tonne/Km,173.0,NON,Pondéral/Distance
+801,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Percement et scellement de trous dans une maçonnerie quelconque, ex: fixation de châssis, crochet d'ancrage...etc",U,518.0,NON,Unitaire
+802,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Scellement de trous dans une maçonnerie quelconque, ex fixation de chassis, crochet d'ancrage... etc",U,434.0,NON,Unitaire
+803,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Percement de trous pour passage de câble dans béton et dalles, épaisseur comprise entre 5cm et 30cm",U,407.0,NON,Unitaire
+804,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Percement d'ouvrages par carottage pour passage de fourreau (chambre, mur....)",U,800.0,NON,Unitaire
+805,Infrastructures Aériennes,Pose et Dépose de Poteaux,Fixation et fourniture des gaines métalliques sur façade et poteau,U,868.0,NON,Unitaire
+806,Infrastructures Aériennes,Pose et Dépose de Poteaux,Fixation des gaines métalliques sur façade et poteau,U,651.0,NON,Unitaire
+807,Infrastructures Aériennes,Pose et Dépose de Poteaux,"Fourniture et pose de tuyaux en PVC (Dim.32mm) sur la façade pour protéger le câble dans le bâtiment, y compris tous les accessoires d'installation",ML,100.0,NON,Linéaire
+920,Infrastructures Aériennes,Personnel Heures Contrôlées,Terrassier ou manoeuvre,H,320.0,NON,Taux Horaire
+921,Infrastructures Aériennes,Personnel Heures Contrôlées,Ouvrier qualifié,H,366.0,NON,Taux Horaire
+922,Infrastructures Aériennes,Personnel Heures Contrôlées,Monteur soudeur,H,503.0,NON,Taux Horaire
+923,Infrastructures Aériennes,Personnel Heures Contrôlées,Chef monteur conducteur de travaux,H,549.0,NON,Taux Horaire
+924,Infrastructures Aériennes,Personnel Heures Contrôlées,technicien supérieur ou ingénieur,H,686.0,NON,Taux Horaire
+926,Infrastructures Aériennes,Personnel Heures Contrôlées,Au-delà des 08 heures de travail jusqu'à 20 heures,%,0.5,OUI,Plus-Value (%)
+927,Infrastructures Aériennes,Personnel Heures Contrôlées,Au-delà de 20 heures de travail jusqu'à 08 heures (travaux de nuit soumis à un ODS special),%,1.0,OUI,Plus-Value (%)
+999,Infrastructures Aériennes,Personnel Heures Contrôlées,Utilisation de la motopompe,H,600.0,NON,Taux Horaire
+1001,Canalisations & Génie Civil,Réalisation des Tranchées,Démolition de revêtement de toute nature jusqu'à 10cm d'épaisseur,M²,394.0,NON,Surfacique/Volumique
+1002,Canalisations & Génie Civil,Réalisation des Tranchées,Plus-value à l'article 1001 par tranche de 10cm supplémentaire,M²,259.0,NON,Surfacique/Volumique
+1100/ST,Canalisations & Génie Civil,Réalisation des Tranchées,"Ouverture de tranchée sous trottoir de 30 cm de largeur et jusqu'à 70 cm de profondeur y compris démolition de revêtement de toute nature, chargement, transport et évacuation des déblais impropres au réemploi a la décharge publique, y compris toutes fournitures pour le remblayage de la tranchée ainsi que son compactage",ML,1610.0,NON,Linéaire
+1100/SC,Canalisations & Génie Civil,Réalisation des Tranchées,"Ouverture de tranchée sous chaussé de 30 cm de largeur et jusqu'à 100 cm de profondeur y compris démolition de revêtement de toute nature, chargement, transport et évacuation des déblais impropres au réemploi a la décharge publique, y compris toutes fournitures pour le remblayage de la tranchée ainsi que son compactage",ML,1992.0,NON,Linéaire
+1100/MN,Canalisations & Génie Civil,Réalisation des Tranchées,"Fouille en mini au micro tranchée sur 40 cm de profondeur sous la chaussé jusqu'à 15 cm de largeur, y compris chargement, transport et évacuation des déblais impropres au réemploi a la décharge publique, toutes fournitures (béton) pour le remplissage de la tranchée",ML,1150.0,NON,Linéaire
+1101/ST,Canalisations & Génie Civil,Réalisation des Tranchées,Fouille en tranchée sous trottoir de 30 cm de largeur et jusqu'à 70 cm de profondeur en terrain meuble à la main,ML,342.0,NON,Linéaire
+1101/SC,Canalisations & Génie Civil,Réalisation des Tranchées,Fouille en tranchée sous chaussé de 30 cm de largeur et jusqu'à 100 cm de profondeur en terrain meuble à la main,ML,488.0,NON,Linéaire
+1102/ST,Canalisations & Génie Civil,Réalisation des Tranchées,Fouille en tranchée sous trottoir de 30 cm de largeur et jusqu'à 70 cm de profondeur en terrain meuble à l'engin mécanique,ML,136.0,NON,Linéaire
+1102/SC,Canalisations & Génie Civil,Réalisation des Tranchées,Fouille en tranchée sous chaussé de 30 cm de largeur et jusqu'à 100 cm de profondeuren terrain meuble à l'engin mécanique,ML,194.0,NON,Linéaire
+1103,Canalisations & Génie Civil,Réalisation des Tranchées,Plus-value pour Fouille en terrain rocheuxaux articles 1100/1101/1102par tranche de 10cm supplementaires indivisible,ML,180.0,NON,Linéaire
+1104,Canalisations & Génie Civil,Réalisation des Tranchées,Fouille sous ouvrage (en sur- profondeur) par ouvrage indivisible,U,2867.0,NON,Unitaire
+1105,Canalisations & Génie Civil,Réalisation des Tranchées,Evacuation des déblais supplémentaires vers la décharge publique,ML,164.0,NON,Linéaire
+1106,Canalisations & Génie Civil,Réalisation des Tranchées,Remblai de 20/25 cm en terre tamisée provenant de la fouille,ML,25.0,NON,Linéaire
+1107,Canalisations & Génie Civil,Réalisation des Tranchées,"Traversée de route, d'autoroute ou de vole ferrée avec perforateur y compris fourniture de fourreau en acier (forage dirige)",ML,2000.0,NON,Linéaire
+2003,Canalisations & Génie Civil,Réalisation des Tranchées,Béton de gravillon dosé à 250 (Fourniture et mise en œuvre),M³,15536.0,NON,Surfacique/Volumique
+2004,Canalisations & Génie Civil,Réalisation des Tranchées,Béton armé dosé à 350 (Fourniture et mise en œuvre),M³,42143.0,NON,Surfacique/Volumique
+2305,Canalisations & Génie Civil,Réalisation des Tranchées,"Percement d'ouvrages par carottage pour passage de fourreau (chambre, mur....)",U,800.0,NON,Unitaire
+3004,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de sable comprenant lit et remblai,ML,142.0,NON,Linéaire
+3005/ST,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de gravier concasséy compris compactage (15 cm de charge),ML,126.0,NON,Linéaire
+3005/SC,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de gravier concassey compris compactage (40 cm de charge),ML,335.0,NON,Linéaire
+3006,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tuf rape (50 cm x 10 cm),ML,101.0,NON,Linéaire
+4002,Canalisations & Génie Civil,Réalisation des Tranchées,Pose du grillage avertisseur de couleur verte,ML,15.0,NON,Linéaire
+4003,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture du grillage avertisseur,ML,35.0,NON,Linéaire
+4004,Canalisations & Génie Civil,Réalisation des Tranchées,"Construction de socle en béton armé pour armoire d'équipement y compris toutes fournitures, demolition, fouille et évacuation des déblais",M3,46000.0,NON,Surfacique/Volumique
+4005,Canalisations & Génie Civil,Réalisation des Tranchées,Réalisation d'une prise de terre < 5 Ohms Y compris accessoires adéquats,U,51750.0,NON,Unitaire
+5002,Canalisations & Génie Civil,Réalisation des Tranchées,"Bitumage à chaud sous trottoir, y compris compactage. Epaisseur: 5cm",M²,2065.0,NON,Surfacique/Volumique
+5003,Canalisations & Génie Civil,Réalisation des Tranchées,"Bitumage à chaud sous chaussée, y compris compactage. Epaisseur: de 07 à 10cm",M²,2962.0,NON,Surfacique/Volumique
+5004,Canalisations & Génie Civil,Réalisation des Tranchées,Réfection en carreaux de ciment y compris fourniture,M²,2530.0,NON,Surfacique/Volumique
+5005,Canalisations & Génie Civil,Réalisation des Tranchées,Réfection en chape de ciment y compris fourniture,M²,1579.0,NON,Surfacique/Volumique
+5006,Canalisations & Génie Civil,Réalisation des Tranchées,Réfection d'auto bloquant y compris fourniture,M²,2628.0,NON,Surfacique/Volumique
+5007,Canalisations & Génie Civil,Réalisation des Tranchées,Réfection en pavé y compris fourniture,M²,1609.0,NON,Surfacique/Volumique
+5008,Canalisations & Génie Civil,Réalisation des Tranchées,Réfection en béton avec treillis soude y compris fourniture,M²,2338.0,NON,Surfacique/Volumique
+5009,Canalisations & Génie Civil,Réalisation des Tranchées,Refection en béton imprimé,M²,6000.0,NON,Surfacique/Volumique
+5101,Canalisations & Génie Civil,Réalisation des Tranchées,Réfection de gazon naturel y compris fourniture,M²,1725.0,NON,Surfacique/Volumique
+5201,Canalisations & Génie Civil,Réalisation des Tranchées,Dépose et repose de bordures de trottoir,ML,616.0,NON,Linéaire
+6000,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture de fourreaux PVC 75/80,U,1338.0,NON,Unitaire
+6001,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture de fourreaux PVC diamètre 110,U,1817.0,NON,Unitaire
+6002,Canalisations & Génie Civil,Réalisation des Tranchées,"Fourniture de fourreaux PEHD diamètre 27,2/32 Y compris accessoires",ML,92.0,NON,Linéaire
+6003,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture de fourreaux PEHD diamètre 34/40 Y compris accessoires,ML,120.0,NON,Linéaire
+6004,Canalisations & Génie Civil,Réalisation des Tranchées,"Fourniture de fourreaux PEHD diamètre 53,6/63 Y compris accessoires",ML,368.0,NON,Linéaire
+6098,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de bouchons étanche d'obturation d'alvéoles,U,202.0,NON,Unitaire
+6099,Canalisations & Génie Civil,Réalisation des Tranchées,"Fourniture et pose sur ouvrage d'art, d'un (01) fourreau en acier galvanisé de diamètre 120mm y compris accessoires de fixation nécessaires",ML,4500.0,NON,Linéaire
+6100,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose d'un (01) fourreau (quel que soit le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage",ML,46.0,NON,Linéaire
+6101,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 2 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage",ML,92.0,NON,Linéaire
+6102,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 3 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,138.0,NON,Linéaire
+6103,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 4 fourreaux (quel que soient le type et le diamètre) v compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,184.0,NON,Linéaire
+6104,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 6 fourreaux (quel que soient le type et le diamètre) v compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,276.0,NON,Linéaire
+6105,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 8 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,368.0,NON,Linéaire
+6106,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 10 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,460.0,NON,Linéaire
+6107,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 12 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,552.0,NON,Linéaire
+6108,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 16 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,736.0,NON,Linéaire
+6109,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 20 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,920.0,NON,Linéaire
+6110,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 24 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,1104.0,NON,Linéaire
+6111,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 30 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,1380.0,NON,Linéaire
+6112,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 36 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,1656.0,NON,Linéaire
+6113,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 42 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,1932.0,NON,Linéaire
+6114,Canalisations & Génie Civil,Réalisation des Tranchées,"Pose de 49 fourreaux (quel que soient le type et le diamètre) y compris nettoyage de fond de fouille, aiguillage et mandrinage)",ML,2254.0,NON,Linéaire
+7000,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 01 fourreau (quel que soit le type et le diamètre),ML,787.0,NON,Linéaire
+7001,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 02 fourreaux (quel que soient le type et le diamètre),ML,841.0,NON,Linéaire
+7002,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 03 fourreaux (quel que soient le type et le diamètre),ML,1074.0,NON,Linéaire
+7003,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 04 fourreaux (quel que soient le type et le diamètre),ML,1222.0,NON,Linéaire
+7004,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 06 fourreaux (quel que soient le type et le diamètre),ML,1851.0,NON,Linéaire
+7005,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 08 fourreaux (quel que soient le type et le diamètre),ML,2103.0,NON,Linéaire
+7006,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 10 fourreaux (quel que soient le type et le diamètre),ML,2566.0,NON,Linéaire
+7007,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 12 fourreaux (quel que soient le type et le diamètre),ML,2913.0,NON,Linéaire
+7008,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 16 fourreaux (quel que soient le type et le diamètre),ML,3400.0,NON,Linéaire
+7009,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 20 fourreaux (quel que soient le type et le diamètre),ML,3766.0,NON,Linéaire
+7010,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 24 fourreaux (quel que soient le type et le diamètre),ML,4179.0,NON,Linéaire
+7011,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 30 fourreaux (quel que soient le type et le diamètre),ML,4504.0,NON,Linéaire
+7012,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 36 fourreaux (quel que soient le type et le diamètre),ML,4873.0,NON,Linéaire
+7013,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 42 fourreaux (quel que soient le type et le diamètre),ML,5120.0,NON,Linéaire
+7014,Canalisations & Génie Civil,Réalisation des Tranchées,Enrobage de conduite à 49 fourreaux (quel que soient le type et le diamètre),ML,5476.0,NON,Linéaire
+7100,Canalisations & Génie Civil,Réalisation des Tranchées,"Fourniture de dalle (52.5x52.5x 2,5)",U,2492.0,NON,Unitaire
+7101,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture des dalles 65x50x5,U,2700.0,NON,Unitaire
+7102,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture de dalle (65x63x5),U,4236.0,NON,Unitaire
+7103,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture de dalle (99x63x5),U,5204.0,NON,Unitaire
+7104,Canalisations & Génie Civil,Réalisation des Tranchées,"Fourniture de dalle (99x31,5 x 10)",U,6006.0,NON,Unitaire
+7201,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tampon en fonte muni de système de verrouillage Classe 8125 1x (495 x 316) pour chambre LOT,U,20000.0,NON,Unitaire
+7202,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tampon en fonte muni de système de verrouillage Classe C250 3x (633 x 495) pour chambre L3T,U,100000.0,NON,Unitaire
+7203,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tampon en fonte muni de système de verrouillage Classe C250 2x (633 x 495) pour chambre,%,0.0,NON,Forfaitaire
+7204,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tampon en fonte muni de système de verrouillage Classe C250 4x (633 x 495) pour chambre L4T,U,140000.0,NON,Unitaire
+7205,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tampon en fonte muni de système de verrouillage Classe C250 3 x (990 x 495) pour chambre LST,U,140000.0,NON,Unitaire
+7206r,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tampon en fonte muni de système de verrouillage Classe D400 pour chambre L3C,U,120000.0,NON,Unitaire
+7207r,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tampon en fonte muni de système de verrouillage Classe D400 pour chambre K1C (Tampon triangulaire),U,140000.0,NON,Unitaire
+7208r,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tampon en fonte muni de systéme de verrouillage Classe D400 pour chambre K2C (Tampon triangulaire),U,150000.0,NON,Unitaire
+7209r,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tampon en fonte muni de système de verrouillage Classe D400 pour chambre K3C (Tampon triangulaire),U,160000.0,NON,Unitaire
+7211,Canalisations & Génie Civil,Réalisation des Tranchées,Pose d'encadrement et tampon en fonte muni de système de verrouillage Classe 8125 (428 x 248) pour chambre LOT,U,3000.0,NON,Unitaire
+7212,Canalisations & Génie Civil,Réalisation des Tranchées,Pose d'encadrement et tampon en fonte muni de système de verrouillage Classe C250 (1489 x 565) pour chambre L3T,U,8000.0,NON,Unitaire
+7213,Canalisations & Génie Civil,Réalisation des Tranchées,Pose d'encadrement et tampon en fonte muni de système de verrouillage Classe C250 (992 x 565) pour chambre ¼ L4T,U,6000.0,NON,Unitaire
+7214,Canalisations & Génie Civil,Réalisation des Tranchées,Pose d'encadrement et tampon en fonte muni de système de verrouillage Classe C250 (1876 x 527) pour chambre L4T,U,8000.0,NON,Unitaire
+7215,Canalisations & Génie Civil,Réalisation des Tranchées,Pose d'encadrement et tampon en fonte muni de système de verrouillage Classe C250 (1795 x 884) pour chambre LST,U,8000.0,NON,Unitaire
+7216r,Canalisations & Génie Civil,Réalisation des Tranchées,Pose d'encadrement et tampon en fonte muni de système de verrouillage Classe C250 (1383 x 531) pour chambre 13C,U,8000.0,NON,Unitaire
+7217r,Canalisations & Génie Civil,Réalisation des Tranchées,Pose d'encadrement et tampon en fonte muni de système de verrouillage Classe D400 (750x750) pour chambre K1C,U,8000.0,NON,Unitaire
+7218r,Canalisations & Génie Civil,Réalisation des Tranchées,Pose d'encadrement et tampon muni de système déverrouillage Classe D400 (750 x 1500) pour chambre KZC,U,8000.0,NON,Unitaire
+7219r,Canalisations & Génie Civil,Réalisation des Tranchées,Pose d'encadrement et tampon muni de système de verrouillage Classe D400 (750 x 1500) pour chambre K3C,U,8000.0,NON,Unitaire
+7222,Canalisations & Génie Civil,Réalisation des Tranchées,Pose d'encadrement et tampon circulaire,U,8000.0,NON,Unitaire
+7301,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type LOT (R),U,30000.0,NON,Unitaire
+7302,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type,%,0.0,NON,Forfaitaire
+7303,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type L3T (A3),U,140000.0,NON,Unitaire
+7304,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type L4T (A4),U,160000.0,NON,Unitaire
+7305,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambre de type LST (81, 82)",U,201564.0,NON,Unitaire
+7312r,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type L3C (A3R),U,160000.0,NON,Unitaire
+7313r,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type K1C (A2r),U,150000.0,NON,Unitaire
+7314r,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type K2C(B1),U,200000.0,NON,Unitaire
+7315r,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type K3C(B2r),U,250000.0,NON,Unitaire
+7999,Canalisations & Génie Civil,Réalisation des Tranchées,"Caniveau coulé sur place 0,20 x 0,25",ML,7533.0,NON,Linéaire
+8000,Canalisations & Génie Civil,Réalisation des Tranchées,"Regard (0,50 x 0,50 x 0,50)",U,5261.0,NON,Unitaire
+8001,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type A1,U,8403.0,NON,Unitaire
+8002,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type A2,U,13528.0,NON,Unitaire
+8003,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type A3,U,21239.0,NON,Unitaire
+8004,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type A4,U,24424.0,NON,Unitaire
+8101,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type 81,U,41360.0,NON,Unitaire
+8102,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type B2,U,78862.0,NON,Unitaire
+8103,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type 83,U,94565.0,NON,Unitaire
+8201,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type C1,U,218287.0,NON,Unitaire
+8202,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type C2,U,272226.0,NON,Unitaire
+8203,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type C3,U,412987.0,NON,Unitaire
+8301,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type D1,U,121859.0,NON,Unitaire
+8302,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type D2,U,165535.0,NON,Unitaire
+8303,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type D3,U,288755.0,NON,Unitaire
+8304,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type D4,U,336145.0,NON,Unitaire
+8401,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type E1,U,390638.0,NON,Unitaire
+8402,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type £2,U,423206.0,NON,Unitaire
+8403,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type E3,U,524561.0,NON,Unitaire
+8404,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre de type E4,U,555107.0,NON,Unitaire
+8002/R,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre renforcée de type A2,U,25300.0,NON,Unitaire
+8003/R,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre renforcée de typeA3,U,28750.0,NON,Unitaire
+8101/R,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre renforcée de type B1,U,59825.0,NON,Unitaire
+8102/R,Canalisations & Génie Civil,Réalisation des Tranchées,Chambre renforcée de type 82,U,79507.0,NON,Unitaire
+8510,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambre typeA1 (02 dalles 65x50x5) (DIM. 1,31m X 0,51m)",U,7756.0,NON,Unitaire
+8511,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambre type A2 (01 dalle 99x63x5} (DIM. 1,00 m X 0,64m)",U,6533.0,NON,Unitaire
+8512,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambre type A3 (02 dalles 63x65x5) (DIM. 1,31 m X 0,64m)",U,7929.0,NON,Unitaire
+8513,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambre type A4 (03 dalles 65x63x5) (DIM. 1,96m x 0.64m)",U,9940.0,NON,Unitaire
+8514,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambres type 81 B2 C1 C2 (03 dalles 99x63x5) (DIM. 1,90 m x 1,00m)",U,11764.0,NON,Unitaire
+8515,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambre type83 (05 dalles 99x63x5) (DIM. 3,17m X 1,00m)",U,17827.0,NON,Unitaire
+8516,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambre typeC3 (04 dalles 99x63x5) (DIM. 2,54m x 1,00m)",U,15865.0,NON,Unitaire
+8520,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambre typeA2R (02 dalies 99x31, 5x10) DIM. (1,00m x 0,64m)",U,10958.0,NON,Unitaire
+8521,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambre typeA3R, D1 (04 dalles63x31, 5x10) DIM. (1,00m x 0.96m)",U,13805.0,NON,Unitaire
+8522,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambres type D2 (04 dalles 99x31, 5x10) DIM. (1,28m x 1,00m)",U,14925.0,NON,Unitaire
+8523,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambres type D3 D4 E1 E2 E3(05 dalles 99x31, 5x10) DIM. (1,59m x 1,00m)",U,21640.0,NON,Unitaire
+8524,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambres type B1R, B2R (06 dalles 99x31, 5×10) DIM (1.91m x 1,00m)",U,18988.0,NON,Unitaire
+8525,Canalisations & Génie Civil,Réalisation des Tranchées,"Chambre typeE4 (07dalles 99x31, 5 x 10) DIM. (2,22m x 1,00m)",U,20932.0,NON,Unitaire
+8530,Canalisations & Génie Civil,Réalisation des Tranchées,Fourniture et pose de tampon circulaire,U,32047.0,NON,Unitaire
+820,Canalisations & Génie Civil,Réalisation des Tranchées,Terrassier ou manoeuvre,H,320.0,NON,Taux Horaire
+821,Canalisations & Génie Civil,Réalisation des Tranchées,Ouvrier qualifié,H,366.0,NON,Taux Horaire
+823,Canalisations & Génie Civil,Réalisation des Tranchées,Conducteur de travaux,H,600.0,NON,Taux Horaire
+824,Canalisations & Génie Civil,Réalisation des Tranchées,Technicien supérieur ou ingénieur,H,686.0,NON,Taux Horaire
+826,Canalisations & Génie Civil,Réalisation des Tranchées,Au-delà de 08 heures de travail jusqu'à 20 heures,H,0.5,OUI,Plus-Value (%)
+827,Canalisations & Génie Civil,Réalisation des Tranchées,Au-delà de 20 heures jusqu'à 08 heures (Travaux de nuit soumis un ODS spécial),H,1.0,OUI,Plus-Value (%)
+01-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Création avec reprise de branchement existant,U,550.0,NON,Unitaire
+02-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Creation y compris installation intérieure,U,1600.0,NON,Unitaire
+03-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Creation non compris installation intérieure (y compris mise en place d'un point de coupure),U,1078.0,NON,Unitaire
+04-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Mutation avec reprise de branchement existant,U,1000.0,NON,Unitaire
+05-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Mutation avec pose de nouveau câble y compris dépose,U,1500.0,NON,Unitaire
+06-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Réfection ligne de branchement,U,1300.0,NON,Unitaire
+07-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Réfection ou modification d'installation intérieure,U,350.0,NON,Unitaire
+42-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Plus-value pour pose de câble en aérien au-delà de 05 portés soit 125 mètres par porté supplémentaire et indivisible de 25 mètres,U,382.0,NON,Unitaire
+44-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Plus-value Pose de câble de l'installation à paire cuivre ou bronze en façade au-delà de 30 mètres par longueur indivisible de 10 mètres,U,312.0,NON,Unitaire
+45-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Dépose de câble aérien,ML,40.0,NON,Linéaire
+46-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Dépose de câble en façade,ML,80.0,NON,Linéaire
+01-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Pose de câble de branchement FO a fibre optique dans goulotte,U,200.0,NON,Unitaire
+02-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,"Pose de câble de branchement FO sans goulotte, y compris fournitures et mise en place d'attaches nécessaires",U,1400.0,NON,Unitaire
+03-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Pose et raccordement de Prise Optique,U,200.0,NON,Unitaire
+04-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Fourniture et pose de goulotte 20x15 mm,ML,120.0,NON,Linéaire
+05-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Fourniture et pose de goulotte 60x20 mm,ML,250.0,NON,Linéaire
+06-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Raccordement de fibre optique avec fusion,U,500.0,NON,Unitaire
+07-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Fourniture et pose gaine a ressort,ML,50.0,NON,Linéaire
+08-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Raccordement de fibre optique avec épissure mécanique,U,50.0,NON,Unitaire
+09-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Repérage et étiquetage,U,100.0,NON,Unitaire
+10-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Teste réflectométrie fibre optique,U,400.0,NON,Unitaire
+11-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Percement de béton pour passage de câble entre pallier,U,250.0,NON,Unitaire
+12-AF,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Percement mural pour passage vers logement,U,200.0,NON,Unitaire
+51-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,"Poteau Simple 5,50 m",U,2679.0,NON,Unitaire
+52-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,"Poteau Simple 6,25 m",U,2885.0,NON,Unitaire
+53-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Poteau Simple 07 m,U,3375.0,NON,Unitaire
+54-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Poteau Simple 08 m,U,3915.0,NON,Unitaire
+55-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,"Poteau Simple 5,50 m à 6,25 m",U,2782.0,NON,Unitaire
+56-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Poteau Simple 07 m à 08 m,U,3645.0,NON,Unitaire
+58-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Plus-value pour fixation sur socle (art 51A8 à art 54 AB),U,0.2,OUI,Plus-Value (%)
+59-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Plus-value pour terrain nécessitant utilisation marteau piqueur (art 51 AB à art 54A8),U,0.2,OUI,Plus-Value (%)
+60-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Plus-value pour armement Quel que soit le type à l'exception du coin piton,U,0.2,OUI,Plus-Value (%)
+64-AB,Raccordement & Lignes d'Abonnés,Lignes d'Abonnés & FTTH Client,Transport de poteau Tonne par kilomètre indivisible y compris opération de manutention,T/Km,173.0,NON,Pondéral/Distance

@@ -1,0 +1,6 @@
+{
+  "name": "Comptoir",
+  "description": "Application simple de gestion d'entreprise en ligne : suivi des stocks, facturation et paperasse administrative.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
